@@ -1,0 +1,74 @@
+echo "<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Breaking: The Internet Finally Has Answers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background: #f6f6f6;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 720px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      font-size: 32px;
+      line-height: 1.2;
+    }
+    .meta {
+      color: #777;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 22px;
+      background: #1a73e8;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+    .button:hover {
+      background: #1558b0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>BREAKING: Experts Confirm What Everyone Suspected All Along</h1>
+    <div class="meta">By Staff Writer · Updated Today</div>
+
+    <p>
+      After months of speculation, leaked messages, and behind-the-scenes chatter,
+      new information has finally surfaced that sheds light on one of the internet’s
+      most enduring mysteries.
+    </p>
+
+    <p>
+      Sources close to the situation say the reveal is “unexpected,” “bold,” and
+      “honestly kind of unnecessary,” but insist the public deserves to see it.
+    </p>
+
+    <a class="button" href="reveal.html">Continue Reading</a>
+  </div>
+</body>
+</html>" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/k4qcjrd2v6-jpg/index.html.git
+git push -u origin main
